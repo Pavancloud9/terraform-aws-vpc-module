@@ -14,10 +14,19 @@ variable "environment" {
 
 }
 
-### ILA ISTE OPTIONAL
 variable "common_tags" {
-    type = "map"
-    default = {
-    
-    }
+    type = map
+    default = { }
+}
+
+variable "public_subnet_cidr" {
+   
+}
+
+variable "private_subnet_cidr" {                                                                                                           
+   
+}
+
+variable "database_subnet_cidr" {
+   
 }
